@@ -42,7 +42,7 @@ export default function Beranda() {
   return (
     <>
       <div className="bg-gradient-to-r from-secondary to-primary text-white text-xs md:text-sm py-2 px-4 text-center font-medium relative z-50">
-        <span className="inline-flex items-center gap-2">
+        <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
           <span className="inline-block w-2 h-2 rounded-full bg-yellow-400 animate-ping"></span>
           <i className="fa-solid fa-star text-yellow-300"></i>
           <span>{k.pengumuman}</span>
@@ -52,14 +52,14 @@ export default function Beranda() {
 
       <header className="sticky top-0 z-40 glass-nav shadow-sm border-b border-slate-100 transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-          <a href="#" className="flex items-center gap-3 group">
-            <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center p-1 shadow-md border border-slate-200 transition-transform group-hover:scale-105">
+          <a href="#" className="flex min-w-0 items-center gap-2 sm:gap-3 group">
+            <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 bg-white rounded-full flex items-center justify-center p-1 shadow-md border border-slate-200 transition-transform group-hover:scale-105">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={k.logo} alt="Tut Wuri Handayani" className="w-10 h-10 object-contain" />
             </div>
             <div>
-              <h1 className="text-secondary font-bold text-base md:text-lg leading-tight tracking-wide group-hover:text-primary transition-colors">{k.nama}</h1>
-              <p className="text-slate-500 text-xs font-semibold uppercase tracking-wider">{k.daerah}</p>
+              <h1 className="text-secondary font-bold text-sm sm:text-base md:text-lg leading-tight tracking-wide group-hover:text-primary transition-colors">{k.nama}</h1>
+              <p className="text-slate-500 text-[10px] sm:text-xs font-semibold uppercase tracking-wider">{k.daerah}</p>
             </div>
           </a>
           <nav className="hidden lg:flex items-center gap-6">
@@ -80,7 +80,7 @@ export default function Beranda() {
             </a>
           </div>
           <button onClick={() => setMenuHp(!menuHp)} className="lg:hidden p-2 text-secondary hover:text-primary focus:outline-none" aria-label="Menu">
-            <i className={`fa-solid ${menuHp ? "fa-xmark" : "fa-bars"} text-2xl`}></i>
+            <span aria-hidden className="text-2xl leading-none">{menuHp ? "✕" : "☰"}</span>
           </button>
         </div>
         {menuHp && (
@@ -99,18 +99,18 @@ export default function Beranda() {
         )}
       </header>
 
-      <section id="beranda" className="relative overflow-hidden bg-gradient-to-b from-teal-50 via-teal-50/50 to-white pt-6 pb-16 md:py-20 lg:py-24">
+      <section id="beranda" className="relative overflow-hidden bg-gradient-to-b from-teal-50 via-teal-50/50 to-white pt-6 pb-12 md:py-20 lg:py-24">
         <div className="absolute top-10 left-4 w-12 h-12 bg-amber-200 rounded-full blur-xl opacity-60 animate-bounce-slow"></div>
         <div className="absolute bottom-20 right-10 w-24 h-24 bg-teal-200 rounded-full blur-2xl opacity-50 animate-float"></div>
         <div className="absolute top-1/3 right-1/4 w-16 h-16 bg-blue-200 rounded-full blur-xl opacity-40 animate-pulse"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-5 text-center lg:text-left" data-aos="fade-right" data-aos-duration="1000">
-              <span className="inline-flex items-center gap-2 bg-teal-100 text-teal-800 text-xs font-bold px-3.5 py-1.5 rounded-full mb-6 uppercase tracking-wider shadow-sm">
+              <span className="inline-flex items-center gap-2 bg-teal-100 text-teal-800 text-[11px] sm:text-xs font-bold px-3.5 py-1.5 rounded-full mb-6 uppercase tracking-wide sm:tracking-wider shadow-sm text-center">
                 <i className="fa-solid fa-shield-halved text-teal-600 animate-pulse"></i>
                 {k.hero.lencana}
               </span>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold text-secondary leading-tight mb-6">
+              <h1 className="text-[28px] leading-snug sm:text-4xl md:text-5xl lg:text-5xl font-extrabold text-secondary leading-tight mb-6">
                 {k.hero.judulAwal} <span className="text-primary relative inline-block">{k.hero.judulSorot}<span className="absolute bottom-0.5 left-0 w-full h-2 bg-amber-300 -z-10 rounded-full"></span></span>{k.hero.judulAkhir}
               </h1>
               <p className="text-slate-600 text-base md:text-lg mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0">{k.hero.sambutan}</p>
@@ -138,7 +138,7 @@ export default function Beranda() {
               <div className="relative mx-auto max-w-2xl lg:max-w-none rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform hover:rotate-1 hover:scale-[1.01] transition-all duration-500">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={k.hero.foto} alt="Anak Sekolah SDN Tirtodranan Purworejo" className="w-full h-auto object-cover" />
-                <div className="absolute bottom-4 left-4 right-4 sm:left-6 sm:bottom-6 glass-card p-4 rounded-2xl flex items-center gap-4 shadow-xl border border-white/60">
+                <div className="absolute bottom-4 left-4 right-4 sm:left-6 sm:bottom-6 glass-card p-3 sm:p-4 rounded-2xl flex items-center gap-3 sm:gap-4 shadow-xl border border-white/60">
                   <div className="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl shrink-0 animate-bounce">
                     <i className="fa-solid fa-award"></i>
                   </div>
@@ -174,9 +174,9 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section id="profil" className="py-16 bg-slate-50 relative overflow-hidden">
+      <section id="profil" className="py-12 md:py-16 bg-slate-50 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-6" data-aos="fade-right">
               <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -221,14 +221,14 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section id="prestasi" className="py-16 bg-white relative">
+      <section id="prestasi" className="py-12 md:py-16 bg-white relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12" data-aos="fade-up">
             <span className="text-sm font-bold text-accent tracking-wider uppercase">{k.prestasi.label}</span>
             <h2 className="text-3xl md:text-4xl font-extrabold text-secondary mt-2 mb-4">{k.prestasi.judul}</h2>
             <p className="text-slate-600">{k.prestasi.isi}</p>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7" data-aos="fade-right">
               <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -258,10 +258,10 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section id="akademik" className="py-16 bg-gradient-to-br from-teal-800 to-secondary text-white relative overflow-hidden">
+      <section id="akademik" className="py-12 md:py-16 bg-gradient-to-br from-teal-800 to-secondary text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.08),transparent)]"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7" data-aos="fade-right">
               <span className="bg-teal-500/30 text-teal-300 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">{k.ppdb.label}</span>
               <h2 className="text-3xl md:text-4xl font-extrabold mt-3 mb-6 leading-tight">{k.ppdb.judul}</h2>
@@ -291,7 +291,7 @@ export default function Beranda() {
                   <label className="block text-xs font-bold text-slate-600 uppercase mb-1">Nama Lengkap Calon Siswa</label>
                   <input name="Nama Lengkap Calon Siswa" type="text" required placeholder="Contoh: Budi Santoso" className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary focus:outline-none text-sm transition" />
                 </div>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-3">
                   <div>
                     <label className="block text-xs font-bold text-slate-600 uppercase mb-1">Tanggal Lahir</label>
                     <input name="Tanggal Lahir" type="date" required className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:ring-2 focus:ring-primary focus:outline-none text-sm transition" />
@@ -322,7 +322,7 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section id="berita" className="py-16 bg-white">
+      <section id="berita" className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
             <div>
@@ -372,9 +372,9 @@ export default function Beranda() {
         </div>
       </section>
 
-      <section id="kontak" className="py-16 bg-slate-50">
+      <section id="kontak" className="py-12 md:py-16 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
             <div className="lg:col-span-5" data-aos="fade-right">
               <span className="text-sm font-bold text-primary tracking-wider uppercase">{k.kontak.label}</span>
               <h2 className="text-3xl font-extrabold text-secondary mt-2 mb-6">{k.kontak.judul}</h2>
@@ -394,7 +394,7 @@ export default function Beranda() {
               </div>
             </div>
             <div className="lg:col-span-7" data-aos="fade-left">
-              <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 bg-white p-2 h-96">
+              <div className="rounded-3xl overflow-hidden shadow-md border border-slate-200 bg-white p-2 h-72 sm:h-96">
                 <iframe src={k.kontak.peta} className="w-full h-full rounded-2xl border-0" allowFullScreen loading="lazy" title="Peta lokasi sekolah"></iframe>
               </div>
             </div>
@@ -404,7 +404,7 @@ export default function Beranda() {
 
       <footer className="bg-secondary text-white pt-12 pb-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-white/10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pb-8 border-b border-white/10">
             <div className="md:col-span-2">
               <div className="flex items-center gap-3 mb-4">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -455,7 +455,7 @@ export default function Beranda() {
 
       {modalPPDB && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-          <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-2xl relative">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full max-h-[92dvh] overflow-y-auto shadow-2xl relative">
             <button onClick={() => setModalPPDB(false)} className="absolute top-4 right-4 text-slate-400 hover:text-slate-600" aria-label="Tutup">
               <i className="fa-solid fa-xmark text-xl"></i>
             </button>

@@ -20,3 +20,12 @@ h1, h2, h3, .font-fun { font-family: 'Fredoka', sans-serif; }
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: #F1F5F9; }
 ::-webkit-scrollbar-thumb { background: #0D9488; border-radius: 4px; }
+
+html, body { max-width: 100%; overflow-x: clip; }
+img, iframe, video { max-width: 100%; }
+@media (max-width: 1023px) {
+  /* Animasi geser kanan/kiri dimatikan di HP/tablet agar tidak ada geser menyamping
+     dan isi tidak hilang menunggu animasi. */
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  input, select, textarea { font-size: 16px !important; }
+}
