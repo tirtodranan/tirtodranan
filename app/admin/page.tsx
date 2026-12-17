@@ -29,13 +29,13 @@ const LABEL: Record<string, string> = {
 };
 const labelDari = (nama: string) => LABEL[nama] ?? nama.replace(/([A-Z])/g, " $1").replace(/^./, (c) => c.toUpperCase());
 
-function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nilai) => void; pesan: (s: string) => void }) {
+function Isian({ nama, v, ubah, pesan, sibuk, terunggah }: { nama: string; v: Nilai; ubah: (n: Nilai) => void; pesan: (s: string) => void; sibuk: (d: number) => void; terunggah: () => void }) {
   if (Array.isArray(v)) return (
     <fieldset className="space-y-3">
       <legend className="pt-2 font-extrabold">{labelDari(nama)}</legend>
       {v.map((x, i) => (
         <div key={i} className="space-y-2 rounded-2xl border border-teal-600/30 p-3">
-          <Isian nama={`${labelDari(nama)} ${i + 1}`} v={x} pesan={pesan} ubah={(n) => ubah(v.map((o, j) => (j === i ? n : o)))} />
+          <Isian nama={`${labelDari(nama)} ${i + 1}`} v={x} pesan={pesan} sibuk={sibuk} terunggah={terunggah} ubah={(n) => ubah(v.map((o, j) => (j === i ? n : o)))} />
           {v.length > 1 && <button type="button" className="text-sm font-bold text-red-600" onClick={() => ubah(v.filter((_, j) => j !== i))}>🗑 Hapus ini</button>}
         </div>
       ))}
@@ -45,20 +45,24 @@ function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nil
   if (typeof v === "object") return (
     <fieldset className="space-y-3">
       <legend className="pt-2 font-extrabold">{labelDari(nama)}</legend>
-      {Object.entries(v).map(([k, x]) => <Isian key={k} nama={k} v={x} pesan={pesan} ubah={(n) => ubah({ ...v, [k]: n })} />)}
+      {Object.entries(v).map(([k, x]) => <Isian key={k} nama={k} v={x} pesan={pesan} sibuk={sibuk} terunggah={terunggah} ubah={(n) => ubah({ ...v, [k]: n })} />)}
     </fieldset>
   );
   const foto = ["foto", "logo", "fotoSekolah", "fotoKepala"].includes(nama);
+  const [pratinjau, setPratinjau] = useState("");
   const panjang = ["isi", "sambutan", "visi", "pengumuman", "peta"].includes(nama);
   const unggah = async (f?: File) => {
     if (!f) return;
-    pesan("Mengunggah foto…");
+    pesan("Mengunggah foto… tunggu sampai selesai, baru klik Simpan Semua.");
+    sibuk(1);
     const data = new FormData();
     data.append("file", f);
     const r = await fetch("/api/admin", { method: "POST", body: data });
     const j = await r.json().catch(() => ({ pesan: "Gagal mengunggah" }));
+    sibuk(-1);
     if (r.ok) ubah(j.path);
-    pesan(r.ok ? "Foto terunggah. Jangan lupa klik Simpan di bawah." : j.pesan);
+    pesan(r.ok ? "Foto terunggah ✓ Menyimpan otomatis…" : j.pesan);
+    if (r.ok) terunggah();
   };
   return (
     <label className="block">
@@ -67,9 +71,9 @@ function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nil
         <span className="block space-y-2">
           {v ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={v} alt="" className="h-36 w-full max-w-sm rounded-2xl object-cover shadow" />
+            <img src={pratinjau || v} alt="" className="h-36 w-full max-w-sm rounded-2xl object-cover shadow" />
           ) : <span className="grid h-24 max-w-sm place-items-center rounded-2xl border-2 border-dashed border-teal-600/40 text-sm opacity-70">Belum ada foto</span>}
-          <input type="file" accept="image/png,image/jpeg,image/webp" className={kotak} onChange={(e) => unggah(e.target.files?.[0])} />
+          <input type="file" accept="image/png,image/jpeg,image/webp" className={kotak} onChange={(e) => { const f = e.target.files?.[0]; if (f) setPratinjau(URL.createObjectURL(f)); unggah(f); }} />
           <small className="opacity-70">JPG, PNG, atau WebP, maksimal 3 MB. {v && <>Foto sekarang: {v}</>}</small>
         </span>
       ) : panjang ? (
@@ -99,8 +103,16 @@ export default function Admin() {
   const [pesan, setPesan] = useState("");
   const [akun, setAkun] = useState({ user: "", sandi: "" });
   const [lihatSandi, setLihatSandi] = useState(false);
+  const [mengunggah, setMengunggah] = useState(0);
+  const [perluSimpan, setPerluSimpan] = useState(false);
   const muat = async () => { const r = await fetch("/api/admin"); if (r.ok) setKonten(await r.json()); };
   useEffect(() => { muat(); }, []);
+  useEffect(() => {
+    if (!perluSimpan || !konten) return;
+    setPerluSimpan(false);
+    kirim({ konten }).then((ok) => { if (ok) setPesan("Foto tersimpan ✓ Website berubah dalam 1–3 menit, lalu refresh halamannya."); });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [perluSimpan, konten]);
   const kirim = async (body: object) => {
     setPesan("Memproses…");
     const r = await fetch("/api/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -145,14 +157,14 @@ export default function Admin() {
               </summary>
               <div className="mt-4 space-y-4 border-t border-dashed border-teal-600/30 pt-4">
                 {kunci.filter((k) => k in konten).map((k) => (
-                  <Isian key={k} nama={k} v={konten[k]} pesan={setPesan}
+                  <Isian key={k} nama={k} v={konten[k]} pesan={setPesan} sibuk={(d) => setMengunggah((n) => Math.max(0, n + d))} terunggah={() => setPerluSimpan(true)}
                     ubah={(n) => setKonten({ ...konten, [k]: n })} />
                 ))}
               </div>
             </details>
           ))}
           <div className="sticky bottom-3 flex flex-wrap items-center gap-3 rounded-3xl border border-teal-600/30 bg-white/90 p-3 shadow-xl backdrop-blur dark:bg-[#12294d]/90">
-            <button className={utama} onClick={() => kirim({ konten })}>💾 Simpan Semua</button>
+            <button className={utama} disabled={mengunggah > 0} style={mengunggah > 0 ? { opacity: .5 } : undefined} onClick={() => kirim({ konten })}>{mengunggah > 0 ? "⏳ Mengunggah foto…" : "💾 Simpan Semua"}</button>
             <button className="rounded-full border border-teal-600/40 px-5 py-2.5 font-bold"
               onClick={async () => { await kirim({ aksi: "keluar" }); setKonten(null); }}>Keluar</button>
             <p role="status" className="font-bold">{pesan}</p>
