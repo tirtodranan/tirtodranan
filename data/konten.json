@@ -1,0 +1,229 @@
+{
+  "nama": "SD Negeri Tirtodranan",
+  "daerah": "Purworejo, Jawa Tengah",
+  "kabupaten": "Kabupaten Purworejo",
+  "url": "https://sdtirtodranan.vercel.app",
+  "judulHero": "Membentuk Generasi Cerdas, Berkarakter & Berprestasi",
+  "deskripsiHero": "SD Negeri Tirtodranan Purworejo — pendidikan berbasis karakter Pancasila, kreativitas, dan teknologi digital menuju Indonesia Emas 2045.",
+  "npsn": "[isi NPSN]",
+  "akreditasi": "[isi akreditasi]",
+  "alamat": "[isi alamat lengkap]",
+  "telepon": "[isi nomor telepon]",
+  "whatsapp": "628xxxxxxxxxx",
+  "email": "[isi email sekolah]",
+  "jamLayanan": "[Senin–Jumat, 07.00–14.00 WIB]",
+  "kepala": "[isi nama kepala sekolah]",
+  "sambutan": "[isi sambutan kepala sekolah — 2 sampai 3 paragraf singkat dan hangat untuk orang tua/wali]",
+  "fotoKepala": "",
+  "logo": "/logo.svg",
+  "fotoSekolah": "/foto-sekolah.jpg",
+  "kartu": [
+    {
+      "ikon": "🏅",
+      "nilai": "[isi]",
+      "label": "Akreditasi"
+    },
+    {
+      "ikon": "👩‍🏫",
+      "nilai": "[isi]",
+      "label": "Guru & Staf"
+    },
+    {
+      "ikon": "🎓",
+      "nilai": "[isi]",
+      "label": "Siswa"
+    },
+    {
+      "ikon": "🏆",
+      "nilai": "[isi]",
+      "label": "Ekstrakurikuler"
+    },
+    {
+      "ikon": "💻",
+      "nilai": "[isi]",
+      "label": "Fasilitas Unggulan"
+    }
+  ],
+  "agenda": [
+    {
+      "tanggal": "[tanggal]",
+      "kategori": "Pengumuman",
+      "judul": "[Judul berita 1]",
+      "foto": ""
+    },
+    {
+      "tanggal": "[tanggal]",
+      "kategori": "Kegiatan",
+      "judul": "[Judul berita 2]",
+      "foto": ""
+    },
+    {
+      "tanggal": "[tanggal]",
+      "kategori": "PPDB",
+      "judul": "[Judul berita 3]",
+      "foto": ""
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "[Contoh] Gedung & halaman sekolah",
+      "kategori": "Kegiatan",
+      "foto": "/foto-sekolah.jpg"
+    },
+    {
+      "judul": "[Contoh] Kegiatan belajar",
+      "kategori": "Belajar",
+      "foto": ""
+    },
+    {
+      "judul": "[Contoh] Olahraga & kesehatan",
+      "kategori": "Olahraga",
+      "foto": ""
+    },
+    {
+      "judul": "[Contoh] Karya & seni siswa",
+      "kategori": "Seni",
+      "foto": ""
+    }
+  ],
+  "halaman": {
+    "profil": {
+      "pengantar": "Sejarah, visi, misi, dan identitas resmi sekolah.",
+      "isi": "[Sejarah sekolah — ceritakan awal berdiri, perkembangan gedung dan fasilitas, serta keadaan sekolah hari ini.]\n\n[Visi sekolah — tulis visi resmi di sini.]\n\n[Misi sekolah — tulis misi resmi, boleh beberapa poin.]",
+      "foto": "",
+      "poin": [
+        "NPSN: [isi NPSN]",
+        "Akreditasi: [isi akreditasi]",
+        "Alamat: [isi alamat lengkap], Purworejo, Jawa Tengah",
+        "Kepala sekolah: [isi nama & gelar]"
+      ]
+    },
+    "guru": {
+      "pengantar": "Guru dan tenaga kependidikan yang mendampingi anak-anak setiap hari.",
+      "isi": "[Perkenalan singkat guru dan tenaga kependidikan. Tulis nama dan tugasnya sesuai data resmi sekolah; jangan menulis alamat rumah atau nomor pribadi.]",
+      "foto": "",
+      "poin": [
+        "[Nama guru] — [kelas / mata pelajaran]",
+        "[Nama guru] — [kelas / mata pelajaran]",
+        "[Nama tenaga kependidikan] — [tugas]"
+      ]
+    },
+    "akademik": {
+      "pengantar": "Program pembelajaran dan pembiasaan karakter di sekolah.",
+      "isi": "[Jelaskan program akademik sekolah: kurikulum yang dipakai, pembiasaan literasi dan numerasi, serta cara sekolah melaporkan perkembangan anak kepada orang tua.]",
+      "foto": "",
+      "poin": [
+        "[Contoh] Literasi pagi sebelum pelajaran",
+        "[Contoh] Pembiasaan karakter: berdoa, antre, jujur, peduli lingkungan",
+        "[Contoh] Laporan perkembangan berkala untuk orang tua"
+      ]
+    },
+    "prestasi": {
+      "pengantar": "Prestasi siswa dan sekolah dari tahun ke tahun.",
+      "isi": "[Tulis prestasi sekolah. Sebutkan tahun, nama lomba, tingkat, dan hasilnya. Jangan menulis nama lengkap siswa — cukup sebutan umum seperti 'siswa kelas 5' atau 'tim sekolah'.]",
+      "foto": "",
+      "poin": [
+        "[Tahun] — [nama lomba & hasil]",
+        "[Tahun] — [nama lomba & hasil]",
+        "[Tahun] — [nama lomba & hasil]"
+      ]
+    },
+    "galeri": {
+      "pengantar": "Momen kegiatan belajar, olahraga, seni, dan acara sekolah.",
+      "isi": "Foto-foto kegiatan sekolah. Unggah foto asli lewat halaman admin; jangan menulis nama lengkap atau data pribadi siswa pada keterangan foto.",
+      "foto": "",
+      "poin": []
+    },
+    "berita": {
+      "pengantar": "Berita, pengumuman, dan agenda terbaru sekolah.",
+      "isi": "[Pengumuman penting untuk orang tua/wali ditulis di sini. Berita terbaru juga tampil di Beranda.]",
+      "foto": "",
+      "poin": []
+    },
+    "ppdb": {
+      "pengantar": "Penerimaan murid baru tahun ajaran 2027/2028: alur, syarat, jadwal, dan tanya jawab.",
+      "isi": "Selamat datang, Bapak/Ibu calon orang tua/wali murid. Ikuti tahapan di bawah ini. Isi tahapan, syarat, dan jadwal disesuaikan dengan petunjuk teknis resmi PPDB/SPMB tahun berjalan.",
+      "foto": "",
+      "poin": [
+        "Fotokopi Kartu Keluarga [jumlah lembar]",
+        "Fotokopi Akta Kelahiran [jumlah lembar]",
+        "Fotokopi KTP orang tua/wali [jumlah lembar]",
+        "[Syarat usia / dokumen lain sesuai ketentuan]"
+      ],
+      "tahapan": [
+        {
+          "judul": "Siapkan berkas",
+          "isi": "Siapkan dokumen pada daftar syarat. Fotokopi yang jelas dan simpan dokumen aslinya."
+        },
+        {
+          "judul": "Daftar",
+          "isi": "[Cara daftar: datang ke sekolah / tautan pendaftaran resmi] pada tanggal di jadwal."
+        },
+        {
+          "judul": "Verifikasi berkas",
+          "isi": "Panitia memeriksa kelengkapan berkas. Bila ada yang kurang, Bapak/Ibu dihubungi untuk melengkapi."
+        },
+        {
+          "judul": "Pengumuman",
+          "isi": "Hasil penerimaan diumumkan pada [tanggal & tempat pengumuman]."
+        },
+        {
+          "judul": "Daftar ulang",
+          "isi": "Calon murid yang diterima daftar ulang pada [tanggal daftar ulang]. Sampai jumpa di hari pertama sekolah."
+        }
+      ],
+      "jadwal": [
+        {
+          "tahap": "Pendaftaran",
+          "tanggal": "[tanggal]"
+        },
+        {
+          "tahap": "Verifikasi berkas",
+          "tanggal": "[tanggal]"
+        },
+        {
+          "tahap": "Pengumuman",
+          "tanggal": "[tanggal]"
+        },
+        {
+          "tahap": "Daftar ulang",
+          "tanggal": "[tanggal]"
+        },
+        {
+          "tahap": "Hari pertama masuk",
+          "tanggal": "[tanggal]"
+        }
+      ],
+      "faq": [
+        {
+          "tanya": "Anak saya umur berapa boleh mendaftar?",
+          "jawab": "[Jawaban syarat usia sesuai ketentuan tahun berjalan.]"
+        },
+        {
+          "tanya": "Berapa biaya pendaftarannya?",
+          "jawab": "[Info biaya resmi, tulis apa adanya.]"
+        },
+        {
+          "tanya": "Berkas saya kurang satu, bagaimana?",
+          "jawab": "Tetap datang dan sampaikan ke panitia. [Ketentuan melengkapi berkas & batas waktunya.]"
+        }
+      ]
+    },
+    "kesiswaan": {
+      "pengantar": "Ekstrakurikuler dan kegiatan pengembangan diri siswa.",
+      "isi": "[Jelaskan kegiatan kesiswaan dan ekstrakurikuler yang benar-benar berjalan, beserta hari latihannya.]",
+      "foto": "",
+      "poin": [
+        "[Contoh] Pramuka — [hari & jam]",
+        "[Contoh] Olahraga — [hari & jam]",
+        "[Contoh] Seni — [hari & jam]"
+      ]
+    },
+    "kontak": {
+      "pengantar": "Alamat, WhatsApp, email, jam layanan, dan peta lokasi sekolah.",
+      "isi": "Ada pertanyaan soal PPDB atau kegiatan sekolah? Hubungi kami pada jam layanan, atau kirim pesan lewat formulir di bawah — pesan terkirim melalui WhatsApp sekolah.",
+      "foto": "",
+      "poin": []
+    }
+  }
+}

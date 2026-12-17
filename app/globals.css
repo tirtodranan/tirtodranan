@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --font-judul: var(--f-judul), system-ui, sans-serif;
+  --font-isi: var(--f-isi), system-ui, sans-serif;
+  --color-langit: #5cc6b8; --color-matahari: #d9ab4e; --color-daun: #14806f;
+  --color-oranye: #d9ab4e; --color-krem: #f1f7f7; --color-tinta: #13233f; --color-malam: #0b1a30;
+}
+body { @apply bg-krem text-tinta font-isi dark:bg-malam dark:text-krem; }
+h1, h2, h3 { @apply font-judul font-semibold; }
+.lempung { @apply rounded-3xl bg-white p-6 dark:bg-white/10;
+  box-shadow: 0 10px 0 rgb(23 54 92 / .12), inset 0 3px 8px rgb(255 255 255 / .5); }
+:focus-visible { outline: 3px solid var(--color-oranye); outline-offset: 3px; }
