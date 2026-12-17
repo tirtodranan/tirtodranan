@@ -13,18 +13,39 @@
     "foto": "/foto-sekolah.jpg",
     "lencanaFotoJudul": "Sekolah Ramah Anak & Berprestasi",
     "lencanaFotoIsi": "SD Negeri Tirtodranan, Kab. Purworejo",
-    "lencanaMelayang": "Smart School 2027",
+    "lencanaMelayang": "SDN Tirtodranan",
     "statistik": [
-      { "nilai": "30+", "label": "Guru Tersertifikasi" },
-      { "nilai": "500+", "label": "Siswa Berbakat" },
-      { "nilai": "15+", "label": "Ekstrakurikuler" }
+      {
+        "nilai": "30+",
+        "label": "Guru Tersertifikasi"
+      },
+      {
+        "nilai": "500+",
+        "label": "Siswa Berbakat"
+      },
+      {
+        "nilai": "15+",
+        "label": "Ekstrakurikuler"
+      }
     ]
   },
   "keunggulan": [
-    { "judul": "Kurikulum Merdeka", "isi": "Pembelajaran adaptif yang berfokus pada bakat, minat, dan potensi unik setiap siswa." },
-    { "judul": "Literasi Digital", "isi": "Fasilitas lab komputer, e-library, dan pengenalan dasar teknologi modern sejak dini." },
-    { "judul": "Karakter Pancasila", "isi": "Menanamkan nilai religius, gotong royong, sopan santun, dan cinta budaya lokal Purworejo." },
-    { "judul": "Ekstrakurikuler Juara", "isi": "Pramuka, tari tradisional, drumband, olahraga, sains club, dan seni kriya." }
+    {
+      "judul": "Kurikulum Merdeka",
+      "isi": "Pembelajaran adaptif yang berfokus pada bakat, minat, dan potensi unik setiap siswa."
+    },
+    {
+      "judul": "Literasi Digital",
+      "isi": "Fasilitas lab komputer, e-library, dan pengenalan dasar teknologi modern sejak dini."
+    },
+    {
+      "judul": "Karakter Pancasila",
+      "isi": "Menanamkan nilai religius, gotong royong, sopan santun, dan cinta budaya lokal Purworejo."
+    },
+    {
+      "judul": "Ekstrakurikuler Juara",
+      "isi": "Pramuka, tari tradisional, drumband, olahraga, sains club, dan seni kriya."
+    }
   ],
   "profil": {
     "label": "Tentang Kami",
@@ -48,9 +69,18 @@
     "lencanaFoto": "Juara Umum FLS2N Purworejo 2027",
     "judulDaftar": "Program & Ekstrakurikuler Unggulan:",
     "daftar": [
-      { "judul": "Prestasi Akademik & Seni", "isi": "Juara Olimpiade Sains Nasional (OSN) & Festival Lomba Seni Siswa Nasional (FLS2N) tingkat Kabupaten Purworejo." },
-      { "judul": "Gerakan Pramuka", "isi": "Pendidikan kedisiplinan, kepanduan, kemandirian, dan cinta alam lewat kepramukaan aktif." },
-      { "judul": "Olahraga & Seni Tradisional", "isi": "Sepak bola, atletik, drumband, serta pelestarian tari tradisional khas Jawa Tengah." }
+      {
+        "judul": "Prestasi Akademik & Seni",
+        "isi": "Juara Olimpiade Sains Nasional (OSN) & Festival Lomba Seni Siswa Nasional (FLS2N) tingkat Kabupaten Purworejo."
+      },
+      {
+        "judul": "Gerakan Pramuka",
+        "isi": "Pendidikan kedisiplinan, kepanduan, kemandirian, dan cinta alam lewat kepramukaan aktif."
+      },
+      {
+        "judul": "Olahraga & Seni Tradisional",
+        "isi": "Sepak bola, atletik, drumband, serta pelestarian tari tradisional khas Jawa Tengah."
+      }
     ]
   },
   "ppdb": {
@@ -68,9 +98,27 @@
     "label": "Berita & Pengumuman",
     "judul": "Kabar Terbaru Sekolah",
     "daftar": [
-      { "kategori": "Kegiatan", "tanggal": "12 Februari 2027", "judul": "Upacara Peringatan Hari Pendidikan & Apresiasi Siswa Berprestasi", "isi": "Apresiasi khusus bagi siswa SDN Tirtodranan yang berhasil meraih penghargaan di tingkat kecamatan.", "foto": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80" },
-      { "kategori": "Akademik", "tanggal": "5 Februari 2027", "judul": "Penerapan Program \"Smart Class\" Berbasis Chromebook 2027", "isi": "SDN Tirtodranan mulai menggunakan perangkat pembelajaran interaktif guna memperkaya literasi digital siswa.", "foto": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" },
-      { "kategori": "Pramuka", "tanggal": "28 Januari 2027", "judul": "Keseruan Persari & Perkemahan Sabtu-Minggu (Persami) Penggalang", "isi": "Melatih kepemimpinan, kepedulian lingkungan, dan kerja sama tim dalam kegiatan Pramuka SDN Tirtodranan.", "foto": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80" }
+      {
+        "kategori": "Kegiatan",
+        "tanggal": "12 Februari 2027",
+        "judul": "Upacara Peringatan Hari Pendidikan & Apresiasi Siswa Berprestasi",
+        "isi": "Apresiasi khusus bagi siswa SDN Tirtodranan yang berhasil meraih penghargaan di tingkat kecamatan.",
+        "foto": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "kategori": "Akademik",
+        "tanggal": "5 Februari 2027",
+        "judul": "Penerapan Program \"Smart Class\" Berbasis Chromebook 2027",
+        "isi": "SDN Tirtodranan mulai menggunakan perangkat pembelajaran interaktif guna memperkaya literasi digital siswa.",
+        "foto": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "kategori": "Pramuka",
+        "tanggal": "28 Januari 2027",
+        "judul": "Keseruan Persari & Perkemahan Sabtu-Minggu (Persami) Penggalang",
+        "isi": "Melatih kepemimpinan, kepedulian lingkungan, dan kerja sama tim dalam kegiatan Pramuka SDN Tirtodranan.",
+        "foto": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80"
+      }
     ]
   },
   "tour": {
