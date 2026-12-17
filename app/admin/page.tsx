@@ -141,6 +141,7 @@ export default function Admin() {
   };
   return (
     <div className="mx-auto max-w-3xl space-y-4 px-4 py-10">
+      <a href="https://sdtirtodranan.vercel.app/" className="inline-flex items-center gap-2 rounded-full border border-teal-600/40 px-4 py-2 text-sm font-bold hover:bg-teal-600/10">← Kembali ke Website Sekolah</a>
       <h1 className="text-3xl">{konten ? "Kelola Website" : "🔐 Login Admin"}</h1>
       <p className="opacity-80">
         {konten
