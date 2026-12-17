@@ -43,7 +43,10 @@ export default function Beranda() {
     <>
       <div className="bg-gradient-to-r from-secondary to-primary text-white text-xs md:text-sm py-2 px-4 text-center font-medium relative z-50">
         <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-          <span className="inline-block w-2 h-2 rounded-full bg-yellow-400 animate-ping"></span>
+          <span className="relative flex w-2.5 h-2.5 shrink-0">
+            <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 animate-ping"></span>
+            <span className="relative inline-flex w-2.5 h-2.5 rounded-full bg-green-400"></span>
+          </span>
           <i className="fa-solid fa-star text-yellow-300"></i>
           <span>{k.pengumuman}</span>
           <a href="#ppdb" className="underline hover:text-yellow-200 ml-2 font-bold transition">Daftar Sekarang →</a>
@@ -134,7 +137,8 @@ export default function Beranda() {
               <div className="relative mx-auto max-w-2xl lg:max-w-none rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform hover:rotate-1 hover:scale-[1.01] transition-all duration-500">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={k.hero.foto} alt="Anak Sekolah SDN Tirtodranan Purworejo" className="w-full h-auto object-cover" />
-                <div className="absolute bottom-4 left-4 right-4 sm:left-6 sm:bottom-6 glass-card p-3 sm:p-4 rounded-2xl flex items-center gap-3 sm:gap-4 shadow-xl border border-white/60">
+              </div>
+              <div className="relative mt-3 mx-auto max-w-2xl lg:max-w-none sm:absolute sm:mt-0 sm:bottom-6 sm:left-6 sm:right-6 glass-card p-3 sm:p-4 rounded-2xl flex items-center gap-3 sm:gap-4 shadow-xl border border-white/60">
                   <div className="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl shrink-0 animate-bounce">
                     <i className="fa-solid fa-award"></i>
                   </div>
@@ -142,7 +146,6 @@ export default function Beranda() {
                     <h4 className="text-secondary font-bold text-sm sm:text-base">{k.hero.lencanaFotoJudul}</h4>
                     <p className="text-xs text-slate-600">{k.hero.lencanaFotoIsi}</p>
                   </div>
-                </div>
               </div>
               <div className="hidden sm:block absolute -top-6 -right-6 bg-white p-3 rounded-2xl shadow-lg border border-slate-100 animate-float">
                 <span className="text-sm font-bold text-emerald-600 flex items-center gap-1">
