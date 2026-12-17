@@ -14,6 +14,7 @@ async function masuk() {
 // Di Vercel menyimpan ke GitHub; di komputer sendiri menyimpan ke file.
 async function simpan(path: string, isi: Buffer) {
   if (!env.GITHUB_TOKEN) {
+    if (env.VERCEL) throw new Error("Penyimpanan admin belum aktif: GITHUB_TOKEN belum diisi di Vercel. Hubungi pengelola website.");
     await mkdir(path.slice(0, path.lastIndexOf("/")), { recursive: true });
     return writeFile(path, isi);
   }
