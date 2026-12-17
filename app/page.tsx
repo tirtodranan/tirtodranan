@@ -54,8 +54,8 @@ export default function Beranda() {
       </div>
 
       <header className="sticky top-0 z-40 glass-nav shadow-sm border-b border-slate-100 transition-all duration-300">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-          <a href="#" className="flex min-w-0 items-center gap-2 sm:gap-3 group">
+        <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center gap-4 xl:gap-6">
+          <a href="#" className="flex min-w-0 shrink-0 items-center gap-2 sm:gap-3 group">
             <div className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 bg-white rounded-full flex items-center justify-center p-1 shadow-md border border-slate-200 transition-transform group-hover:scale-105">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={k.logo} alt="Tut Wuri Handayani" className="w-10 h-10 object-contain" />
@@ -65,31 +65,31 @@ export default function Beranda() {
               <p className="text-slate-500 text-[10px] sm:text-xs font-semibold uppercase tracking-wider">{k.daerah}</p>
             </div>
           </a>
-          <nav className="hidden lg:flex items-center gap-6">
+          <nav className="hidden xl:flex flex-1 items-center justify-center gap-5 2xl:gap-7 whitespace-nowrap">
             {MENU.map(([t, href]) => (
               <a key={t} href={href} className="text-secondary hover:text-primary font-semibold text-sm transition-colors relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-full after:h-0.5 after:bg-primary after:transform after:scale-x-0 hover:after:scale-x-100 after:transition-transform">{t}</a>
             ))}
           </nav>
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden xl:flex shrink-0 items-center gap-3 whitespace-nowrap">
             <button onClick={() => setModalPPDB(true)} className="bg-gradient-to-r from-primary to-emerald-500 hover:from-emerald-500 hover:to-primary text-white font-bold text-xs uppercase tracking-wider px-5 py-2.5 rounded-full shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 animate-pulse-glow">
               <span className="w-2 h-2 rounded-full bg-yellow-300 animate-ping"></span>
               PPDB 2027
             </button>
-            <a href="/admin" className="text-secondary hover:text-primary font-bold text-xs uppercase tracking-wider transition-colors flex items-center gap-1.5">
+            <a href="/admin" className="border border-slate-300 hover:border-primary text-secondary hover:text-primary font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-full transition-colors flex items-center gap-1.5">
               <i className="fa-solid fa-lock"></i> Login Admin
             </a>
           </div>
-          <button onClick={() => setMenuHp(!menuHp)} className="lg:hidden p-2 text-secondary hover:text-primary focus:outline-none" aria-label="Menu">
+          <button onClick={() => setMenuHp(!menuHp)} className="xl:hidden ml-auto p-2 text-secondary hover:text-primary focus:outline-none" aria-label="Menu">
             <span aria-hidden className="text-2xl leading-none">{menuHp ? "✕" : "☰"}</span>
           </button>
         </div>
         {menuHp && (
-          <div className="menu-hp-animasi lg:hidden bg-white border-b border-slate-200 absolute w-full left-0 top-20 shadow-lg z-30">
-            <div className="px-4 pt-3 pb-6 space-y-2">
+          <div className="menu-hp-animasi xl:hidden bg-white border-b border-slate-200 absolute w-full left-0 top-20 shadow-lg z-30">
+            <div className="px-4 pt-3 pb-6 space-y-1">
               {MENU_HP.map(([t, href]) => (
                 <a key={t} onClick={() => setMenuHp(false)} href={href} className="block px-4 py-2.5 rounded-lg text-secondary hover:bg-teal-50 hover:text-primary font-semibold">{t}</a>
               ))}
-              <div className="pt-4 flex flex-col gap-2">
+              <div className="mt-3 border-t border-slate-200 pt-4 flex flex-col gap-2">
                 <button onClick={() => { setMenuHp(false); setModalPPDB(true); }} className="w-full bg-primary text-white py-2.5 rounded-lg font-bold shadow-md">PPDB 2027 (Daftar Sekarang)</button>
                 <a href="/admin" className="w-full text-center border border-slate-300 text-secondary py-2.5 rounded-lg font-bold"><i className="fa-solid fa-lock mr-1"></i> Login Admin</a>
               </div>
