@@ -416,11 +416,6 @@ export default function Beranda() {
                 <li><a href="#berita" className="hover:text-white transition"><i className="fa-solid fa-images mr-1 text-xs"></i> Galeri Kegiatan</a></li>
                 <li><a href="/admin" className="hover:text-white transition"><i className="fa-solid fa-lock mr-1 text-xs"></i> Login Admin</a></li>
               </ul>
-              <div className="mt-4 pt-2 border-t border-white/10">
-                <span className="inline-flex items-center gap-1.5 bg-black/30 px-2.5 py-1 rounded-md text-xs font-mono text-emerald-300 border border-emerald-500/30">
-                  <i className="fa-solid fa-cloud-arrow-up"></i> Deployed via Vercel
-                </span>
-              </div>
             </div>
           </div>
           <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400">
