@@ -81,7 +81,7 @@ export default function Beranda() {
           </button>
         </div>
         {menuHp && (
-          <div className="lg:hidden bg-white border-b border-slate-200 absolute w-full left-0 top-20 shadow-lg z-30">
+          <div className="menu-hp-animasi lg:hidden bg-white border-b border-slate-200 absolute w-full left-0 top-20 shadow-lg z-30">
             <div className="px-4 pt-3 pb-6 space-y-2">
               {MENU_HP.map(([t, href]) => (
                 <a key={t} onClick={() => setMenuHp(false)} href={href} className="block px-4 py-2.5 rounded-lg text-secondary hover:bg-teal-50 hover:text-primary font-semibold">{t}</a>

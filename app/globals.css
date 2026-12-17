@@ -24,8 +24,24 @@ h1, h2, h3, .font-fun { font-family: 'Fredoka', sans-serif; }
 html, body { max-width: 100%; overflow-x: clip; }
 img, iframe, video { max-width: 100%; }
 @media (max-width: 1023px) {
-  /* Animasi geser kanan/kiri dimatikan di HP/tablet agar tidak ada geser menyamping
-     dan isi tidak hilang menunggu animasi. */
-  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  /* Animasi gerakan tetap hidup di HP/tablet seperti di web, tetapi jarak geser
+     kanan/kiri diperkecil agar tidak menimbulkan geser menyamping. */
+  [data-aos="fade-right"]:not(.aos-animate) { transform: translateX(-28px) !important; }
+  [data-aos="fade-left"]:not(.aos-animate) { transform: translateX(28px) !important; }
+  [data-aos="fade-up"]:not(.aos-animate) { transform: translateY(36px) !important; }
+  [data-aos="zoom-in"]:not(.aos-animate) { transform: scale(.92) !important; }
   input, select, textarea { font-size: 16px !important; }
 }
+
+/* Menu HP muncul bergerak turun */
+@keyframes menuTurun { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: translateY(0); } }
+.menu-hp-animasi { animation: menuTurun .32s ease both; }
+.menu-hp-animasi a { animation: menuTurun .4s ease both; }
+.menu-hp-animasi a:nth-child(2) { animation-delay: .04s; }
+.menu-hp-animasi a:nth-child(3) { animation-delay: .08s; }
+.menu-hp-animasi a:nth-child(4) { animation-delay: .12s; }
+.menu-hp-animasi a:nth-child(5) { animation-delay: .16s; }
+.menu-hp-animasi a:nth-child(6) { animation-delay: .2s; }
+.menu-hp-animasi a:nth-child(7) { animation-delay: .24s; }
+.menu-hp-animasi a:nth-child(8) { animation-delay: .28s; }
+.menu-hp-animasi a:nth-child(9) { animation-delay: .32s; }
