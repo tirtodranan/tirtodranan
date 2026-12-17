@@ -68,9 +68,6 @@ export default function Beranda() {
             ))}
           </nav>
           <div className="hidden lg:flex items-center gap-3">
-            <a href="#virtual-tour" className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-4 py-2 rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center gap-2">
-              <i className="fa-solid fa-vr-cardboard"></i> Tour 360°
-            </a>
             <button onClick={() => setModalPPDB(true)} className="bg-gradient-to-r from-primary to-emerald-500 hover:from-emerald-500 hover:to-primary text-white font-bold text-xs uppercase tracking-wider px-5 py-2.5 rounded-full shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 animate-pulse-glow">
               <span className="w-2 h-2 rounded-full bg-yellow-300 animate-ping"></span>
               PPDB 2027
@@ -90,7 +87,6 @@ export default function Beranda() {
                 <a key={t} onClick={() => setMenuHp(false)} href={href} className="block px-4 py-2.5 rounded-lg text-secondary hover:bg-teal-50 hover:text-primary font-semibold">{t}</a>
               ))}
               <div className="pt-4 flex flex-col gap-2">
-                <a onClick={() => setMenuHp(false)} href="#virtual-tour" className="w-full text-center border border-primary text-primary py-2.5 rounded-lg font-bold">Virtual Tour 360°</a>
                 <button onClick={() => { setMenuHp(false); setModalPPDB(true); }} className="w-full bg-primary text-white py-2.5 rounded-lg font-bold shadow-md">PPDB 2027 (Daftar Sekarang)</button>
                 <a href="/admin" className="w-full text-center border border-slate-300 text-secondary py-2.5 rounded-lg font-bold"><i className="fa-solid fa-lock mr-1"></i> Login Admin</a>
               </div>
@@ -350,25 +346,6 @@ export default function Beranda() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section id="virtual-tour" className="py-12 bg-teal-50 border-y border-teal-100 relative overflow-hidden">
-        <div className="max-w-5xl mx-auto px-4 text-center relative z-10" data-aos="zoom-in">
-          <div className="w-16 h-16 bg-white text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-4 shadow-md animate-bounce-slow">
-            <i className="fa-solid fa-vr-cardboard"></i>
-          </div>
-          <h3 className="text-2xl md:text-3xl font-extrabold text-secondary mb-3">{k.tour.judul}</h3>
-          <p className="text-slate-600 max-w-xl mx-auto mb-6 text-sm md:text-base">{k.tour.isi}</p>
-          {k.tour.tautan ? (
-            <a href={k.tour.tautan} target="_blank" rel="noreferrer" className="inline-block bg-primary hover:bg-teal-700 text-white font-bold px-6 py-3 rounded-full shadow-lg transition">
-              <i className="fa-solid fa-street-view mr-1"></i> Mulai Tour Virtual 360°
-            </a>
-          ) : (
-            <button onClick={() => alert("Fitur Virtual Tour 360° sedang memuat model panorama sekolah...")} className="bg-primary hover:bg-teal-700 text-white font-bold px-6 py-3 rounded-full shadow-lg transition">
-              <i className="fa-solid fa-street-view mr-1"></i> Mulai Tour Virtual 360°
-            </button>
-          )}
         </div>
       </section>
 

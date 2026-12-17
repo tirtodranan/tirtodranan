@@ -21,7 +21,6 @@ const LABEL: Record<string, string> = {
   ppdb: "Bagian PPDB & formulir", gelombangLabel: "Keterangan gelombang", gelombang: "Jadwal gelombang",
   usiaLabel: "Keterangan syarat usia", usia: "Syarat usia", judulFormulir: "Judul formulir", isiFormulir: "Keterangan formulir",
   berita: "Bagian Berita", kategori: "Kategori", tanggal: "Tanggal",
-  tour: "Bagian Virtual Tour 360°", tautan: "Tautan tour 360° (kosongkan bila belum ada)",
   kontak: "Bagian Kontak", alamat: "Alamat sekolah", telepon: "Telepon / WhatsApp (tampil)",
   whatsapp: "Nomor WhatsApp tujuan formulir (format 628…)", email: "Email resmi", peta: "Tautan peta Google Maps (embed)",
   footer: "Bagian bawah (footer)", facebook: "Tautan Facebook", instagram: "Tautan Instagram",
@@ -93,7 +92,6 @@ const BAGIAN: [string, string, string[]][] = [
   ["🏆 Prestasi & ekstrakurikuler", "Foto prestasi, lencana juara, dan daftar program unggulan.", ["prestasi"]],
   ["🎓 PPDB & formulir pendaftaran", "Judul PPDB, jadwal gelombang, syarat usia, dan keterangan formulir. Isian formulir terkirim ke WhatsApp di bagian Kontak.", ["ppdb"]],
   ["📰 Berita & pengumuman", "Tiga kartu berita: kategori, tanggal, judul, isi, foto.", ["berita"]],
-  ["🥽 Virtual Tour 360°", "Judul, isi, dan tautan tour bila sudah ada.", ["tour"]],
   ["📍 Kontak & peta", "Alamat, telepon, WhatsApp tujuan formulir, email, dan peta.", ["kontak"]],
   ["🔻 Bagian bawah (footer)", "Teks penutup, tautan media sosial, dan hak cipta.", ["footer"]],
 ];
