@@ -1,229 +1,100 @@
 {
-  "nama": "SD Negeri Tirtodranan",
-  "daerah": "Purworejo, Jawa Tengah",
-  "kabupaten": "Kabupaten Purworejo",
+  "nama": "SD NEGERI TIRTODRANAN",
+  "daerah": "Kab. Purworejo, Jawa Tengah",
   "url": "https://sdtirtodranan.vercel.app",
-  "judulHero": "Membentuk Generasi Cerdas, Berkarakter & Berprestasi",
-  "deskripsiHero": "SD Negeri Tirtodranan Purworejo — pendidikan berbasis karakter Pancasila, kreativitas, dan teknologi digital menuju Indonesia Emas 2045.",
-  "npsn": "[isi NPSN]",
-  "akreditasi": "[isi akreditasi]",
-  "alamat": "[isi alamat lengkap]",
-  "telepon": "[isi nomor telepon]",
-  "whatsapp": "628xxxxxxxxxx",
-  "email": "[isi email sekolah]",
-  "jamLayanan": "[Senin–Jumat, 07.00–14.00 WIB]",
-  "kepala": "[isi nama kepala sekolah]",
-  "sambutan": "[isi sambutan kepala sekolah — 2 sampai 3 paragraf singkat dan hangat untuk orang tua/wali]",
-  "fotoKepala": "",
-  "logo": "/logo.svg",
-  "fotoSekolah": "/foto-sekolah.jpg",
-  "kartu": [
-    {
-      "ikon": "🏅",
-      "nilai": "[isi]",
-      "label": "Akreditasi"
-    },
-    {
-      "ikon": "👩‍🏫",
-      "nilai": "[isi]",
-      "label": "Guru & Staf"
-    },
-    {
-      "ikon": "🎓",
-      "nilai": "[isi]",
-      "label": "Siswa"
-    },
-    {
-      "ikon": "🏆",
-      "nilai": "[isi]",
-      "label": "Ekstrakurikuler"
-    },
-    {
-      "ikon": "💻",
-      "nilai": "[isi]",
-      "label": "Fasilitas Unggulan"
-    }
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Tut_Wuri_Handayani.png",
+  "pengumuman": "Pendaftaran Peserta Didik Baru (PPDB) Tahun Ajaran 2027/2028 Telah Dibuka!",
+  "hero": {
+    "lencana": "Terakreditasi A (Unggul) • Kurikulum Merdeka 2027",
+    "judulAwal": "Membentuk Generasi",
+    "judulSorot": "Cerdas",
+    "judulAkhir": ", Berkarakter & Berprestasi",
+    "sambutan": "Selamat datang di SD Negeri Tirtodranan Purworejo. Kami menginspirasi masa depan putra-putri bangsa melalui pembelajaran berbasis nilai-nilai luhur, karakter Pancasila, dan inovasi teknologi digital.",
+    "foto": "/foto-sekolah.jpg",
+    "lencanaFotoJudul": "Sekolah Ramah Anak & Berprestasi",
+    "lencanaFotoIsi": "SD Negeri Tirtodranan, Kab. Purworejo",
+    "lencanaMelayang": "Smart School 2027",
+    "statistik": [
+      { "nilai": "30+", "label": "Guru Tersertifikasi" },
+      { "nilai": "500+", "label": "Siswa Berbakat" },
+      { "nilai": "15+", "label": "Ekstrakurikuler" }
+    ]
+  },
+  "keunggulan": [
+    { "judul": "Kurikulum Merdeka", "isi": "Pembelajaran adaptif yang berfokus pada bakat, minat, dan potensi unik setiap siswa." },
+    { "judul": "Literasi Digital", "isi": "Fasilitas lab komputer, e-library, dan pengenalan dasar teknologi modern sejak dini." },
+    { "judul": "Karakter Pancasila", "isi": "Menanamkan nilai religius, gotong royong, sopan santun, dan cinta budaya lokal Purworejo." },
+    { "judul": "Ekstrakurikuler Juara", "isi": "Pramuka, tari tradisional, drumband, olahraga, sains club, dan seni kriya." }
   ],
-  "agenda": [
-    {
-      "tanggal": "[tanggal]",
-      "kategori": "Pengumuman",
-      "judul": "[Judul berita 1]",
-      "foto": ""
-    },
-    {
-      "tanggal": "[tanggal]",
-      "kategori": "Kegiatan",
-      "judul": "[Judul berita 2]",
-      "foto": ""
-    },
-    {
-      "tanggal": "[tanggal]",
-      "kategori": "PPDB",
-      "judul": "[Judul berita 3]",
-      "foto": ""
-    }
-  ],
-  "galeri": [
-    {
-      "judul": "[Contoh] Gedung & halaman sekolah",
-      "kategori": "Kegiatan",
-      "foto": "/foto-sekolah.jpg"
-    },
-    {
-      "judul": "[Contoh] Kegiatan belajar",
-      "kategori": "Belajar",
-      "foto": ""
-    },
-    {
-      "judul": "[Contoh] Olahraga & kesehatan",
-      "kategori": "Olahraga",
-      "foto": ""
-    },
-    {
-      "judul": "[Contoh] Karya & seni siswa",
-      "kategori": "Seni",
-      "foto": ""
-    }
-  ],
-  "halaman": {
-    "profil": {
-      "pengantar": "Sejarah, visi, misi, dan identitas resmi sekolah.",
-      "isi": "[Sejarah sekolah — ceritakan awal berdiri, perkembangan gedung dan fasilitas, serta keadaan sekolah hari ini.]\n\n[Visi sekolah — tulis visi resmi di sini.]\n\n[Misi sekolah — tulis misi resmi, boleh beberapa poin.]",
-      "foto": "",
-      "poin": [
-        "NPSN: [isi NPSN]",
-        "Akreditasi: [isi akreditasi]",
-        "Alamat: [isi alamat lengkap], Purworejo, Jawa Tengah",
-        "Kepala sekolah: [isi nama & gelar]"
-      ]
-    },
-    "guru": {
-      "pengantar": "Guru dan tenaga kependidikan yang mendampingi anak-anak setiap hari.",
-      "isi": "[Perkenalan singkat guru dan tenaga kependidikan. Tulis nama dan tugasnya sesuai data resmi sekolah; jangan menulis alamat rumah atau nomor pribadi.]",
-      "foto": "",
-      "poin": [
-        "[Nama guru] — [kelas / mata pelajaran]",
-        "[Nama guru] — [kelas / mata pelajaran]",
-        "[Nama tenaga kependidikan] — [tugas]"
-      ]
-    },
-    "akademik": {
-      "pengantar": "Program pembelajaran dan pembiasaan karakter di sekolah.",
-      "isi": "[Jelaskan program akademik sekolah: kurikulum yang dipakai, pembiasaan literasi dan numerasi, serta cara sekolah melaporkan perkembangan anak kepada orang tua.]",
-      "foto": "",
-      "poin": [
-        "[Contoh] Literasi pagi sebelum pelajaran",
-        "[Contoh] Pembiasaan karakter: berdoa, antre, jujur, peduli lingkungan",
-        "[Contoh] Laporan perkembangan berkala untuk orang tua"
-      ]
-    },
-    "prestasi": {
-      "pengantar": "Prestasi siswa dan sekolah dari tahun ke tahun.",
-      "isi": "[Tulis prestasi sekolah. Sebutkan tahun, nama lomba, tingkat, dan hasilnya. Jangan menulis nama lengkap siswa — cukup sebutan umum seperti 'siswa kelas 5' atau 'tim sekolah'.]",
-      "foto": "",
-      "poin": [
-        "[Tahun] — [nama lomba & hasil]",
-        "[Tahun] — [nama lomba & hasil]",
-        "[Tahun] — [nama lomba & hasil]"
-      ]
-    },
-    "galeri": {
-      "pengantar": "Momen kegiatan belajar, olahraga, seni, dan acara sekolah.",
-      "isi": "Foto-foto kegiatan sekolah. Unggah foto asli lewat halaman admin; jangan menulis nama lengkap atau data pribadi siswa pada keterangan foto.",
-      "foto": "",
-      "poin": []
-    },
-    "berita": {
-      "pengantar": "Berita, pengumuman, dan agenda terbaru sekolah.",
-      "isi": "[Pengumuman penting untuk orang tua/wali ditulis di sini. Berita terbaru juga tampil di Beranda.]",
-      "foto": "",
-      "poin": []
-    },
-    "ppdb": {
-      "pengantar": "Penerimaan murid baru tahun ajaran 2027/2028: alur, syarat, jadwal, dan tanya jawab.",
-      "isi": "Selamat datang, Bapak/Ibu calon orang tua/wali murid. Ikuti tahapan di bawah ini. Isi tahapan, syarat, dan jadwal disesuaikan dengan petunjuk teknis resmi PPDB/SPMB tahun berjalan.",
-      "foto": "",
-      "poin": [
-        "Fotokopi Kartu Keluarga [jumlah lembar]",
-        "Fotokopi Akta Kelahiran [jumlah lembar]",
-        "Fotokopi KTP orang tua/wali [jumlah lembar]",
-        "[Syarat usia / dokumen lain sesuai ketentuan]"
-      ],
-      "tahapan": [
-        {
-          "judul": "Siapkan berkas",
-          "isi": "Siapkan dokumen pada daftar syarat. Fotokopi yang jelas dan simpan dokumen aslinya."
-        },
-        {
-          "judul": "Daftar",
-          "isi": "[Cara daftar: datang ke sekolah / tautan pendaftaran resmi] pada tanggal di jadwal."
-        },
-        {
-          "judul": "Verifikasi berkas",
-          "isi": "Panitia memeriksa kelengkapan berkas. Bila ada yang kurang, Bapak/Ibu dihubungi untuk melengkapi."
-        },
-        {
-          "judul": "Pengumuman",
-          "isi": "Hasil penerimaan diumumkan pada [tanggal & tempat pengumuman]."
-        },
-        {
-          "judul": "Daftar ulang",
-          "isi": "Calon murid yang diterima daftar ulang pada [tanggal daftar ulang]. Sampai jumpa di hari pertama sekolah."
-        }
-      ],
-      "jadwal": [
-        {
-          "tahap": "Pendaftaran",
-          "tanggal": "[tanggal]"
-        },
-        {
-          "tahap": "Verifikasi berkas",
-          "tanggal": "[tanggal]"
-        },
-        {
-          "tahap": "Pengumuman",
-          "tanggal": "[tanggal]"
-        },
-        {
-          "tahap": "Daftar ulang",
-          "tanggal": "[tanggal]"
-        },
-        {
-          "tahap": "Hari pertama masuk",
-          "tanggal": "[tanggal]"
-        }
-      ],
-      "faq": [
-        {
-          "tanya": "Anak saya umur berapa boleh mendaftar?",
-          "jawab": "[Jawaban syarat usia sesuai ketentuan tahun berjalan.]"
-        },
-        {
-          "tanya": "Berapa biaya pendaftarannya?",
-          "jawab": "[Info biaya resmi, tulis apa adanya.]"
-        },
-        {
-          "tanya": "Berkas saya kurang satu, bagaimana?",
-          "jawab": "Tetap datang dan sampaikan ke panitia. [Ketentuan melengkapi berkas & batas waktunya.]"
-        }
-      ]
-    },
-    "kesiswaan": {
-      "pengantar": "Ekstrakurikuler dan kegiatan pengembangan diri siswa.",
-      "isi": "[Jelaskan kegiatan kesiswaan dan ekstrakurikuler yang benar-benar berjalan, beserta hari latihannya.]",
-      "foto": "",
-      "poin": [
-        "[Contoh] Pramuka — [hari & jam]",
-        "[Contoh] Olahraga — [hari & jam]",
-        "[Contoh] Seni — [hari & jam]"
-      ]
-    },
-    "kontak": {
-      "pengantar": "Alamat, WhatsApp, email, jam layanan, dan peta lokasi sekolah.",
-      "isi": "Ada pertanyaan soal PPDB atau kegiatan sekolah? Hubungi kami pada jam layanan, atau kirim pesan lewat formulir di bawah — pesan terkirim melalui WhatsApp sekolah.",
-      "foto": "",
-      "poin": []
-    }
+  "profil": {
+    "label": "Tentang Kami",
+    "judul": "Pendidikan Berkualitas, Hangat & Menginspirasi",
+    "isi": "SD Negeri Tirtodranan Purworejo berdedikasi menciptakan lingkungan belajar yang menyenangkan bagi setiap anak. Dipandu oleh guru-guru profesional yang ramah dan tersertifikasi, kami menerapkan Kurikulum Merdeka dengan metode pembelajaran aktif, inovatif, dan kolaboratif.",
+    "foto": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80",
+    "lencanaFoto": "Kelas Digital Interaktif",
+    "visi": "\"Terwujudnya peserta didik yang unggul dalam prestasi, berakhlak mulia, berkarakter Pancasila, menguasai teknologi, dan peduli lingkungan.\"",
+    "misi": [
+      "Menyelenggarakan pembelajaran berkualitas berbasis karakter dan kearifan lokal.",
+      "Membiasakan budaya religius, disiplin, santun, dan gotong royong.",
+      "Mengembangkan literasi dasar, numerasi, dan pengenalan teknologi digital."
+    ],
+    "motto": "\"CERDAS - BERKARAKTER - BERBUDAYA - BERPRESTASI\""
+  },
+  "prestasi": {
+    "label": "Prestasi & Bakat",
+    "judul": "Ruang Tumbuh Bagi Talenta Muda",
+    "isi": "Setiap anak di SDN Tirtodranan didorong untuk mengeksplorasi minat dan bakat mereka hingga mencapai potensi terbaiknya.",
+    "foto": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80",
+    "lencanaFoto": "Juara Umum FLS2N Purworejo 2027",
+    "judulDaftar": "Program & Ekstrakurikuler Unggulan:",
+    "daftar": [
+      { "judul": "Prestasi Akademik & Seni", "isi": "Juara Olimpiade Sains Nasional (OSN) & Festival Lomba Seni Siswa Nasional (FLS2N) tingkat Kabupaten Purworejo." },
+      { "judul": "Gerakan Pramuka", "isi": "Pendidikan kedisiplinan, kepanduan, kemandirian, dan cinta alam lewat kepramukaan aktif." },
+      { "judul": "Olahraga & Seni Tradisional", "isi": "Sepak bola, atletik, drumband, serta pelestarian tari tradisional khas Jawa Tengah." }
+    ]
+  },
+  "ppdb": {
+    "label": "PPDB Online TA 2027/2028",
+    "judul": "Mari Bergabung Bersama Keluarga Besar SDN Tirtodranan!",
+    "isi": "Penerimaan Peserta Didik Baru (PPDB) tahun ajaran 2027/2028 kini sepenuhnya online, transparan, dan mudah. Dapatkan pendidikan terbaik yang mengutamakan kenyamanan, keamanan, dan kebahagiaan belajar anak.",
+    "gelombangLabel": "Gelombang I",
+    "gelombang": "Januari - April 2027",
+    "usiaLabel": "Syarat Usia",
+    "usia": "Minimal 6 - 7 Tahun",
+    "judulFormulir": "Formulir Pendaftaran Awal",
+    "isiFormulir": "Isi formulir singkat untuk konfirmasi pendaftaran PPDB 2027."
+  },
+  "berita": {
+    "label": "Berita & Pengumuman",
+    "judul": "Kabar Terbaru Sekolah",
+    "daftar": [
+      { "kategori": "Kegiatan", "tanggal": "12 Februari 2027", "judul": "Upacara Peringatan Hari Pendidikan & Apresiasi Siswa Berprestasi", "isi": "Apresiasi khusus bagi siswa SDN Tirtodranan yang berhasil meraih penghargaan di tingkat kecamatan.", "foto": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80" },
+      { "kategori": "Akademik", "tanggal": "5 Februari 2027", "judul": "Penerapan Program \"Smart Class\" Berbasis Chromebook 2027", "isi": "SDN Tirtodranan mulai menggunakan perangkat pembelajaran interaktif guna memperkaya literasi digital siswa.", "foto": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" },
+      { "kategori": "Pramuka", "tanggal": "28 Januari 2027", "judul": "Keseruan Persari & Perkemahan Sabtu-Minggu (Persami) Penggalang", "isi": "Melatih kepemimpinan, kepedulian lingkungan, dan kerja sama tim dalam kegiatan Pramuka SDN Tirtodranan.", "foto": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80" }
+    ]
+  },
+  "tour": {
+    "judul": "Jelajahi SDN Tirtodranan Lewat Virtual Tour 360°",
+    "isi": "Lihat langsung fasilitas kelas, perpustakaan, lapangan, dan taman sekolah secara virtual dari rumah Anda.",
+    "tautan": ""
+  },
+  "kontak": {
+    "label": "Hubungi Kami",
+    "judul": "Informasi Kontak Sekolah",
+    "isi": "Punya pertanyaan seputar pendaftaran, kegiatan belajar, atau kunjungan sekolah? Silakan hubungi kami melalui kontak di bawah ini.",
+    "alamat": "Desa Tirtodranan, Kecamatan Purworejo, Kabupaten Purworejo, Jawa Tengah, Kode Pos 54111",
+    "telepon": "+62 812-3456-7890 (Admin PPDB)",
+    "whatsapp": "6281234567890",
+    "email": "sdntirtodranan@sch.id",
+    "peta": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126588.62772594416!2d109.966954!3d-7.7122114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a93557e0cc0bb%3A0x3027c76954d1930!2sPurworejo%2C%20Kabupaten%20Purworejo%2C%20Jawa%20Tengah!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+  },
+  "footer": {
+    "isi": "Membentuk generasi cerdas, berkarakter Pancasila, dan siap menyongsong masa depan yang gemilang.",
+    "facebook": "#",
+    "instagram": "#",
+    "youtube": "#",
+    "tiktok": "#",
+    "hakCipta": "© 2027 SD Negeri Tirtodranan Purworejo. All Rights Reserved.",
+    "catatan": "Dibuat dengan ❤️ untuk Masa Depan Pendidikan Indonesia"
   }
 }

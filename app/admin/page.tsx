@@ -2,30 +2,30 @@
 import { useEffect, useState } from "react";
 
 type Nilai = string | Nilai[] | { [k: string]: Nilai };
-const kotak = "w-full rounded-xl border border-daun/40 bg-white p-2.5 text-tinta dark:bg-white/10 dark:text-krem";
+const kotak = "w-full rounded-xl border border-teal-600/40 bg-white p-2.5 text-slate-800";
 const utama = "rounded-full bg-linear-to-r from-[#0f766e] to-[#a87a22] px-6 py-2.5 font-bold text-white shadow transition hover:-translate-y-0.5";
 const kosong = (v: Nilai): Nilai => typeof v === "string" ? "" : Array.isArray(v) ? v.map(kosong) : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, kosong(x)]));
 
 // Nama kolom dalam Bahasa Indonesia agar mudah diisi tanpa paham kode.
 const LABEL: Record<string, string> = {
-  nama: "Nama sekolah", daerah: "Daerah", kabupaten: "Kabupaten",
-  url: "Alamat website (setelah deploy)", judulHero: "Judul besar Beranda",
-  deskripsiHero: "Kalimat pembuka Beranda", npsn: "NPSN", akreditasi: "Akreditasi",
-  alamat: "Alamat lengkap", telepon: "Nomor telepon / WhatsApp (tampil)",
-  whatsapp: "Nomor WhatsApp formulir (format 628…)", email: "Email sekolah",
-  jamLayanan: "Jam layanan", kepala: "Nama kepala sekolah",
-  sambutan: "Sambutan kepala sekolah", fotoKepala: "Foto kepala sekolah",
-  logo: "Logo sekolah", fotoSekolah: "Foto utama Beranda (gedung & siswa)",
-  kartu: "Kartu statistik Beranda", agenda: "Agenda & berita Beranda",
-  galeri: "Foto galeri", halaman: "Isi halaman-halaman",
-  ikon: "Ikon (emoji)", nilai: "Angka / nilai", label: "Keterangan kartu",
-  tanggal: "Tanggal", kategori: "Kategori", judul: "Judul", foto: "Foto",
-  pengantar: "Kalimat pembuka halaman", isi: "Isi teks (pisahkan paragraf dengan baris kosong)",
-  poin: "Daftar poin", tahapan: "Tahapan PPDB", jadwal: "Jadwal PPDB", faq: "Tanya jawab",
-  tahap: "Tahapan", tanya: "Pertanyaan", jawab: "Jawaban",
-  profil: "Halaman Profil", guru: "Halaman Guru", akademik: "Halaman Akademik",
-  prestasi: "Halaman Prestasi", berita: "Halaman Berita", ppdb: "Halaman PPDB 2027",
-  kesiswaan: "Halaman Kesiswaan", kontak: "Halaman Kontak",
+  nama: "Nama sekolah", daerah: "Daerah (di bawah nama sekolah)", url: "Alamat website",
+  logo: "Logo sekolah", pengumuman: "Teks pengumuman paling atas",
+  hero: "Bagian utama (hero)", lencana: "Lencana di atas judul", judulAwal: "Judul — bagian awal",
+  judulSorot: "Judul — kata berwarna teal", judulAkhir: "Judul — bagian akhir",
+  sambutan: "Kalimat sambutan di bawah judul", foto: "Foto", lencanaFotoJudul: "Judul lencana di atas foto",
+  lencanaFotoIsi: "Isi lencana di atas foto", lencanaFoto: "Lencana di atas foto", lencanaMelayang: "Lencana melayang kanan atas foto",
+  statistik: "Angka statistik", nilai: "Angka", label: "Keterangan",
+  keunggulan: "Empat kartu keunggulan", judul: "Judul", isi: "Isi teks",
+  profil: "Bagian Profil", visi: "Visi", misi: "Misi (satu baris satu poin)", motto: "Motto",
+  prestasi: "Bagian Prestasi", judulDaftar: "Judul daftar program", daftar: "Daftar",
+  ppdb: "Bagian PPDB & formulir", gelombangLabel: "Keterangan gelombang", gelombang: "Jadwal gelombang",
+  usiaLabel: "Keterangan syarat usia", usia: "Syarat usia", judulFormulir: "Judul formulir", isiFormulir: "Keterangan formulir",
+  berita: "Bagian Berita", kategori: "Kategori", tanggal: "Tanggal",
+  tour: "Bagian Virtual Tour 360°", tautan: "Tautan tour 360° (kosongkan bila belum ada)",
+  kontak: "Bagian Kontak", alamat: "Alamat sekolah", telepon: "Telepon / WhatsApp (tampil)",
+  whatsapp: "Nomor WhatsApp tujuan formulir (format 628…)", email: "Email resmi", peta: "Tautan peta Google Maps (embed)",
+  footer: "Bagian bawah (footer)", facebook: "Tautan Facebook", instagram: "Tautan Instagram",
+  youtube: "Tautan YouTube", tiktok: "Tautan TikTok", hakCipta: "Teks hak cipta", catatan: "Catatan paling bawah",
 };
 const labelDari = (nama: string) => LABEL[nama] ?? nama.replace(/([A-Z])/g, " $1").replace(/^./, (c) => c.toUpperCase());
 
@@ -34,7 +34,7 @@ function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nil
     <fieldset className="space-y-3">
       <legend className="pt-2 font-extrabold">{labelDari(nama)}</legend>
       {v.map((x, i) => (
-        <div key={i} className="space-y-2 rounded-2xl border border-daun/30 p-3">
+        <div key={i} className="space-y-2 rounded-2xl border border-teal-600/30 p-3">
           <Isian nama={`${labelDari(nama)} ${i + 1}`} v={x} pesan={pesan} ubah={(n) => ubah(v.map((o, j) => (j === i ? n : o)))} />
           {v.length > 1 && <button type="button" className="text-sm font-bold text-red-600" onClick={() => ubah(v.filter((_, j) => j !== i))}>🗑 Hapus ini</button>}
         </div>
@@ -49,7 +49,7 @@ function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nil
     </fieldset>
   );
   const foto = ["foto", "logo", "fotoSekolah", "fotoKepala"].includes(nama);
-  const panjang = ["isi", "sambutan", "deskripsiHero", "pengantar", "jawab"].includes(nama);
+  const panjang = ["isi", "sambutan", "visi", "pengumuman", "peta"].includes(nama);
   const unggah = async (f?: File) => {
     if (!f) return;
     pesan("Mengunggah foto…");
@@ -68,7 +68,7 @@ function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nil
           {v ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={v} alt="" className="h-36 w-full max-w-sm rounded-2xl object-cover shadow" />
-          ) : <span className="grid h-24 max-w-sm place-items-center rounded-2xl border-2 border-dashed border-daun/40 text-sm opacity-70">Belum ada foto</span>}
+          ) : <span className="grid h-24 max-w-sm place-items-center rounded-2xl border-2 border-dashed border-teal-600/40 text-sm opacity-70">Belum ada foto</span>}
           <input type="file" accept="image/png,image/jpeg,image/webp" className={kotak} onChange={(e) => unggah(e.target.files?.[0])} />
           <small className="opacity-70">JPG, PNG, atau WebP, maksimal 3 MB. {v && <>Foto sekarang: {v}</>}</small>
         </span>
@@ -82,11 +82,16 @@ function Isian({ nama, v, ubah, pesan }: { nama: string; v: Nilai; ubah: (n: Nil
 }
 
 const BAGIAN: [string, string, string[]][] = [
-  ["🏫 Identitas, kontak & Beranda", "Nama, alamat, WhatsApp, judul Beranda, sambutan, logo, dan foto utama.", ["nama", "daerah", "kabupaten", "url", "judulHero", "deskripsiHero", "npsn", "akreditasi", "alamat", "telepon", "whatsapp", "email", "jamLayanan", "kepala", "sambutan", "fotoKepala", "logo", "fotoSekolah"]],
-  ["📊 Kartu statistik Beranda", "Lima kartu angka di bawah foto utama.", ["kartu"]],
-  ["📰 Agenda & berita", "Tiga kartu berita di Beranda dan halaman Berita.", ["agenda"]],
-  ["🖼️ Galeri foto", "Foto-foto kegiatan di halaman Galeri.", ["galeri"]],
-  ["📄 Isi halaman-halaman", "Profil, Guru, Akademik, Prestasi, Berita, PPDB, Kesiswaan, Kontak.", ["halaman"]],
+  ["🏫 Identitas & pengumuman atas", "Nama sekolah, daerah, logo, alamat website, dan teks pengumuman PPDB paling atas.", ["nama", "daerah", "url", "logo", "pengumuman"]],
+  ["🌟 Bagian utama (hero)", "Lencana, judul besar, sambutan, foto utama, dan tiga angka statistik.", ["hero"]],
+  ["✨ Empat kartu keunggulan", "Kurikulum Merdeka, Literasi Digital, Karakter Pancasila, Ekstrakurikuler Juara.", ["keunggulan"]],
+  ["📖 Profil, visi, misi, motto", "Foto kelas, teks tentang kami, dan tab Visi / Misi / Motto.", ["profil"]],
+  ["🏆 Prestasi & ekstrakurikuler", "Foto prestasi, lencana juara, dan daftar program unggulan.", ["prestasi"]],
+  ["🎓 PPDB & formulir pendaftaran", "Judul PPDB, jadwal gelombang, syarat usia, dan keterangan formulir. Isian formulir terkirim ke WhatsApp di bagian Kontak.", ["ppdb"]],
+  ["📰 Berita & pengumuman", "Tiga kartu berita: kategori, tanggal, judul, isi, foto.", ["berita"]],
+  ["🥽 Virtual Tour 360°", "Judul, isi, dan tautan tour bila sudah ada.", ["tour"]],
+  ["📍 Kontak & peta", "Alamat, telepon, WhatsApp tujuan formulir, email, dan peta.", ["kontak"]],
+  ["🔻 Bagian bawah (footer)", "Teks penutup, tautan media sosial, dan hak cipta.", ["footer"]],
 ];
 
 export default function Admin() {
@@ -107,7 +112,7 @@ export default function Admin() {
       <h1 className="text-3xl">{konten ? "Kelola Website" : "🔐 Login Admin"}</h1>
       <p className="opacity-80">
         {konten
-          ? "Isi teks dan foto pada bagian-bagian di bawah, lalu klik Simpan. Website diperbarui otomatis dalam 1–3 menit. Kolom bertanda [isi …] adalah data yang belum diisi."
+          ? "Isi teks dan foto pada bagian-bagian di bawah, lalu klik Simpan. Website diperbarui otomatis dalam 1–3 menit. Semua teks dan foto website bisa diubah dari sini."
           : "Masuk untuk mengisi teks dan foto website sekolah."}
       </p>
       {!konten ? (
@@ -138,7 +143,7 @@ export default function Admin() {
                 <span aria-hidden className="float-right transition group-open:rotate-180">⌄</span>
                 <span className="block text-sm font-normal opacity-75">{ket}</span>
               </summary>
-              <div className="mt-4 space-y-4 border-t border-dashed border-daun/30 pt-4">
+              <div className="mt-4 space-y-4 border-t border-dashed border-teal-600/30 pt-4">
                 {kunci.filter((k) => k in konten).map((k) => (
                   <Isian key={k} nama={k} v={konten[k]} pesan={setPesan}
                     ubah={(n) => setKonten({ ...konten, [k]: n })} />
@@ -146,9 +151,9 @@ export default function Admin() {
               </div>
             </details>
           ))}
-          <div className="sticky bottom-3 flex flex-wrap items-center gap-3 rounded-3xl border border-daun/30 bg-white/90 p-3 shadow-xl backdrop-blur dark:bg-[#12294d]/90">
+          <div className="sticky bottom-3 flex flex-wrap items-center gap-3 rounded-3xl border border-teal-600/30 bg-white/90 p-3 shadow-xl backdrop-blur dark:bg-[#12294d]/90">
             <button className={utama} onClick={() => kirim({ konten })}>💾 Simpan Semua</button>
-            <button className="rounded-full border border-daun/40 px-5 py-2.5 font-bold"
+            <button className="rounded-full border border-teal-600/40 px-5 py-2.5 font-bold"
               onClick={async () => { await kirim({ aksi: "keluar" }); setKonten(null); }}>Keluar</button>
             <p role="status" className="font-bold">{pesan}</p>
           </div>
