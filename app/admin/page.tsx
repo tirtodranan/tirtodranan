@@ -52,16 +52,38 @@ function Isian({ nama, v, ubah, pesan, sibuk, terunggah }: { nama: string; v: Ni
   const panjang = ["isi", "sambutan", "visi", "pengumuman", "peta"].includes(nama);
   const unggah = async (f?: File) => {
     if (!f) return;
-    pesan("Mengunggah foto… tunggu sampai selesai, baru klik Simpan Semua.");
+    pesan("Menyiapkan foto…");
     sibuk(1);
-    const data = new FormData();
-    data.append("file", f);
-    const r = await fetch("/api/admin", { method: "POST", body: data });
-    const j = await r.json().catch(() => ({ pesan: "Gagal mengunggah" }));
-    sibuk(-1);
-    if (r.ok) ubah(j.path);
-    pesan(r.ok ? "Foto terunggah ✓ Menyimpan otomatis…" : j.pesan);
-    if (r.ok) terunggah();
+    try {
+      // Kecilkan foto besar otomatis di browser agar selalu bisa diunggah.
+      let berkas: Blob = f;
+      let namaBerkas = f.name;
+      try {
+        const bmp = await createImageBitmap(f);
+        const skala = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+        if (skala < 1 || f.size > 900_000) {
+          const c = document.createElement("canvas");
+          c.width = Math.round(bmp.width * skala);
+          c.height = Math.round(bmp.height * skala);
+          c.getContext("2d")!.drawImage(bmp, 0, 0, c.width, c.height);
+          berkas = await new Promise<Blob>((ok, gagal) => c.toBlob((b) => (b ? ok(b) : gagal(new Error("gagal"))), "image/jpeg", 0.85));
+          namaBerkas = "foto.jpg";
+        }
+      } catch { /* format tidak terbaca canvas: unggah apa adanya */ }
+      pesan("Mengunggah foto… tunggu sampai muncul pesan tersimpan.");
+      const data = new FormData();
+      data.append("file", berkas, namaBerkas);
+      const r = await fetch("/api/admin", { method: "POST", body: data });
+      const j = await r.json().catch(() => ({ pesan: `Gagal mengunggah (kode ${r.status}). Coba lagi.` }));
+      if (!r.ok) throw new Error(j.pesan || "Gagal mengunggah");
+      ubah(j.path);
+      pesan("Foto terunggah ✓ Menyimpan otomatis…");
+      terunggah();
+    } catch (e) {
+      pesan(e instanceof Error ? e.message : "Gagal mengunggah. Coba lagi.");
+    } finally {
+      sibuk(-1);
+    }
   };
   return (
     <label className="block">
@@ -73,7 +95,7 @@ function Isian({ nama, v, ubah, pesan, sibuk, terunggah }: { nama: string; v: Ni
             <img src={pratinjau || v} alt="" className="h-36 w-full max-w-sm rounded-2xl object-cover shadow" />
           ) : <span className="grid h-24 max-w-sm place-items-center rounded-2xl border-2 border-dashed border-teal-600/40 text-sm opacity-70">Belum ada foto</span>}
           <input type="file" accept="image/png,image/jpeg,image/webp" className={kotak} onChange={(e) => { const f = e.target.files?.[0]; if (f) setPratinjau(URL.createObjectURL(f)); unggah(f); }} />
-          <small className="opacity-70">JPG, PNG, atau WebP, maksimal 3 MB. {v && <>Foto sekarang: {v}</>}</small>
+          <small className="opacity-70">JPG, PNG, atau WebP. Foto besar otomatis dikecilkan. {v && <>Foto sekarang: {v}</>}</small>
         </span>
       ) : panjang ? (
         <textarea rows={5} className={kotak} value={v} onChange={(e) => ubah(e.target.value)} />
